@@ -1,3 +1,5 @@
+简体中文 · [English](README.en.md) · [Русский](README.ru.md)
+
 <div align="center">
 
 <img src="assets/icon.png" width="120" alt="IslandLyrics" />
